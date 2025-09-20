@@ -1,0 +1,14 @@
+.category {
+  border: 2px solid sandybrown;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.category-description {
+  height: 200px;
+  overflow-y: auto;
+}
+
+.category-bg {
+  background-color: lightgreen;
+}

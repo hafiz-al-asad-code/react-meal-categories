@@ -1,0 +1,27 @@
+.categories {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.cartedMealContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  text-align: center;
+}
+
+.cartedMealContainer img {
+  width: 60px;
+}
+
+.cartedMealCard {
+  display: flex;
+  flex-direction: column;
+}
+
+.favouriteCategoriesContainer {
+  display: flex;
+  column-gap: 60px;
+  flex-wrap: wrap;
+}
